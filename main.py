@@ -250,7 +250,7 @@ def show_create_account():
         if not all((name, phone, pin, confirmation, deposit_text)):
             status.configure(text="All fields are required")
             return
-        if not phone.isdigit() or len(phone) < 7:
+        if not phone.isdigit() or len(phone) < 11:
             status.configure(text="Enter a valid phone number")
             return
         if not pin.isdigit() or len(pin) != 4:
